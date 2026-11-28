@@ -27,7 +27,7 @@ public:
 	static I2cExpander* getInstance();
 
 private:
-	TwoWire* i2c;
+	TwoWire* i2c = &Wire;
 	bool init();
 
 	void _write(uint16_t port, uint8_t reg);
